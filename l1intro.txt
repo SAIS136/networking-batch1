@@ -1,0 +1,138 @@
+=> Networking Foundation
+
+    => Network ?
+        Computer
+        Phone
+        Printer
+        Server
+        Router
+            Communicate / Sharing
+
+    => Resource
+        File / Phone
+        Internet Connection
+        Printer
+        Website
+        Database
+        Voice/Video Call
+
+    => Network
+        Internet -> Router(wifi router)
+        Router -> Laptop
+        Router -> Phone
+        Router -> TV
+
+        ( Local Network / LAN )
+
+=> Network Type?
+
+    1. PAN      Personal Area Network               Phone/Bluetooth/Earphone
+    2. LAN      Local Area Network                  Home/Office/School
+    3. WLAN      Wireless Area Network              Wifi LAN
+    4. MAN      Metropolitan Area Network           One City Network
+    5. WAN      Wide Area Network                   Wide LAN Connection
+    6. VPN      Virtual Private Network             Private Internet
+
+
+------------------------------------------------------
+
+=> Internet vs Intranet
+
+    Internet = World Wide Network ( Network to Networks )
+    Intranet = Company / Organization (Private Network )
+
+
+------------------------------------------------------
+
+=> Internet vs World Wide Web
+
+    Internet x Web
+
+    Internet
+        World Wide Network ( Network Infrastructure)
+
+    Internet ?
+        Web
+        Email
+        File transfer
+        Online Game
+        Voice/Video Call
+        Messaging
+        VPN
+
+    World Wide Web
+        Just Service , HTTP / HTTPS ( website )
+
+------------------------------------------------------
+
+=> Client vs Server
+
+    Client
+        request data / Service
+        application / device
+
+        eg : Chrome , Firefox
+            Android/IOS application
+            API , Postman , Bruno , curl
+            Reactjs Web application
+            Backend application
+
+    Server
+        Client request
+        Process
+        Response
+
+        Application / Computer
+
+            Detail Process
+                1. Request
+                2. Input Validation
+                3. Authentication / Authorization
+                4. Business Logic
+                5. Database query
+                6. Response
+
+    Application
+
+        Client / Server
+
+        Node.js API > Reactjs APP (Server)
+        Node.js API > Payment API (Client)
+
+        Client / Server = Role
+
+
+------------------------------------------------------
+
+=> Request Response Flow
+
+    https://jsonplaceholder.typicode.com/posts
+
+    1. Browser send URL (Uniform Resource Locater)
+    2. DNS (Domain Name Service) IP address
+    3. Destination IP (Network Connection Setup) TCP service (Transmission Control Protocol)
+    4. HTTPS (Hypertext Transfer Protocol Secure)
+    5. HTTP Request
+    6. Server Request Process
+    7. HTTP Response
+    8. Show in Browser or Use For Javascript
+
+    # TCP service (Transmission Control Protocol)
+    1. SYN (Synchronize) B to S  = calling (Seq = 100)
+    2. SYN-ACK S to B     = answering,question (Seq = 300 , ACK = 100+1)
+    3. ACK (Acknowledge) B to S       = start talking (seq = 300+1)
+
+
+    #TLS (Transport Layer Security)
+        Base on SSL (Secure Sockets Layer)
+
+        1. Client Hello (TLS ver. 1.2 1.3) (Cipher Suite , AES/RSA/GCM) (Random Number) (Session ID)
+        2. Server Hello
+        3. Server Certificate
+        4. Client Key Exchange
+        5. Change Cipher Specification
+        6. Finished (Secure Connection)
+
+
+        AES = Advanced Encryption Standard
+        RSA = Rivest-Shamir-Adleman

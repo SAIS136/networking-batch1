@@ -1,0 +1,19 @@
+=> OSI Model 7 Layers (Open Systems Interconnection - Reference Model)
+
+
+Layer 7 : Application Layer     (User / Application Network Service)    HTTPS,DNS,SMTP,FTP,DHCP
+Layer 6 : Presentation Layer    (Data Format,Encryption,Compression)    JPEG,JSON
+Layer 5 : Session Layer         (Communication session)                 Session Management
+Layer 4 : Transport Layer       (End to End delivery port)              TCP (Transmission Control Protocol) , UDP (User Datagram Protocol)
+Layer 3 : Network Layer         (IP Addressing , Routing)               IPV4,IVP6
+Layer 2 : Data Link Layer       (Local delivery,frame,MAC)              Ethernet , Wifi Router , Switch , ARP (Address Resolution Protocol = Convert IP Address to MAC Address)
+Layer 1 : Physical Layer        (Signal , Physical Connection)          Ethernet Copper Cable (cat5,cat6) , RJ45 connector , Fiber Optic Cable , radio waves = Wifi,Bluetooth , UBS , Network Interface Card (NIC)
+
+
+HTTPS = Hypertext Transfer Protocol,
+DNS = Domain Name Service,
+SMTP = Simple Mail Transfer Protocol,
+FTP = File Transfer Protocol,
+
+A P S T N D P = All People Seem To Need Data Processing
+P D N T S P A = Please Do Not Throw Sausage Pizza Away

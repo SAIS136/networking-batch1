@@ -1,0 +1,16 @@
+=>
+
+    # Linux
+        ip neigh
+
+        ipaddr
+        ifconfig
+
+        ip route                    routing table
+        ip route show default       default gateway
+        ip route get 8.8.8.8        how's going 8.8.8.8
+
+    # Windows
+    arp -a
+
+------------------------------------------------
