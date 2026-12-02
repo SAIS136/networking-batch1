@@ -1,0 +1,178 @@
+=> Network Device
+    End Device to connect/way/control/security
+    Frame/Packet
+
+    End Devices (host)
+    Eg.
+        Desktop/Laptop Computer
+        Smartphone
+        Printer
+        IP Camera / NVR (Network Video Recorder)
+        Smart TV / IoT Devices (Internet of Things)
+        Speaker
+        IP Phone
+        Server
+        Network Devices
+
+        NIC (Network Interface Card)
+
+            NIC types
+                (i) Ethernet NIC = Network Cable
+                (ii) Wireless NIC = Wifi
+                (iii) Fiber NIC = Fiber Optic Cable
+
+            NIC has a unique MAC Address (Media Access Control) assigned by the manufacturer
+
+            MAC Address = E4:6F:13:AB:23
+
+
+---
+
+    #Hub (Layer 1)
+        A Hub is an older Networking Device than connect multiples device together in a single location.
+
+        How it work?
+            When data arrives on one port , the hub does not check with device it is meant for instead if broadcast the data to all other
+
+            eg : Computer A to Computer C Data sent > Computer B C D E
+
+        Bandwidth Share
+        Collision
+        Data share to all ports
+        Network Slow
+        MAC Address table
+        Half-Duplex
+
+---
+
+    #Switch (Intelligence)
+
+        Connect multiple devices within a Local Area Network (LAN)
+
+            MAC Address table
+            Full-Duplex
+
+            3 step work
+                (i) Learning
+                (ii) Forwarding
+                (iii) Filtering (unknown unicast)
+
+        Switch (Layer 2 Switch) Data Link Layer
+
+            Forward frames based on the MAC address (Hardware Address) to determine with port to send data out
+
+            Very fast and cost-effective
+
+            No VLAN (Virtual LAN) , Cannot read Ip address
+
+            Used as small Networks, Access Layer large Networks
+
+
+        Switch (Layer 3 Switch)
+
+            can do as layer 2 , read Ip address , VLAN (Virtual LAN) , Router system available (DHCP)
+
+            No need Router (Eliminates the need for a separate Router, making routing faster & more efficient)
+
+            More expensive than layer 2 Switches and Slightly slow due to processing overhead.
+
+            Commonly used in the Core Layer and Distribution Layer of large enterprise Networks.
+
+            https://youtube.com
+            facebook
+            gamedownload
+            channelmyanmar
+
+
+        Switch (Layer 4 Switch) Transport Layer
+
+            can do as layer 2,3 , read Ip address and port (HTTP 80 , HTTPS 443), QoS (Quality of Service), Load Balancing , VLAN (Virtual LAN) , Router system available (DHCP)
+
+            No need Router (Eliminates the need for a separate Router, making routing faster & more efficient)
+
+            More expensive than layer 2 Switches and Slightly slow due to processing overhead.
+
+            Commonly used in the Core Layer and Distribution Layer of large enterprise Networks , Data Center.
+
+            youtube*
+            facebook
+            gamedownload
+            channelmyanmar
+
+        Switch (Layer 7 Switch)
+
+            can do as layer 2,3,4 , read Ip address and port (HTTP 80 , HTTPS 443), QoS (Quality of Service), Load Balancing , firewall, can read user content , VLAN (Virtual LAN) , Router system available (DHCP)
+
+            No need Router (Eliminates the need for a separate Router, making routing faster & more efficient)
+
+            More expensive than layer 2 Switches and Slightly slow due to processing overhead.
+
+            Commonly used in the Core Layer and Distribution Layer of large enterprise Networks , Data Center.
+
+            facebook video ban
+
+
+        POE Switch (Power over Ethernet Switch)
+
+            A PoE Switch is a specila type of network switch that can direct both data and Electric power (DC) through a single Ethernet.
+
+            AP (Wifi Access Point)
+            IP Camera
+            IP Phone (office desk phone , hotel, hospital)
+
+            # PoE Standard
+            IEEE 802.3af            15.4W
+            IEEE 802.3at (PoE+)     30W
+            IEEE 802.3bt (PoE++)    60W 90W
+
+            IEEE = Institute of Electrical and Electronic Engineers
+            802 = LAN/WAN Networking stands
+
+            802.3 = Ethernet
+            802.11 = Wifi
+            802.15 = Bluetooth
+            802.1 = VLANs
+
+            802 ?
+            80 = 1980
+            2 = February (2nd month)
+
+            *** Check Device PoE Support or not?
+            *** Port Watt amount , Switch Watt Budget
+
+        => (i) Unmanaged Switch
+            layer 2
+
+        => (ii) Smart Switch (web)
+            layer 3
+
+        => (iii) Managed Switch(web/console)
+            layer 4,7
+
+        => (iv) POE Switch
+
+
+---------------
+
+    #Wireless Access Point
+        Connects Wireless device(like phones,laptops) to a LAN (local area network).
+        It's primary function is to broadcast a Wifi signal for Wireless connectivity.
+
+    # Modem / ONT (modulator - demodulator / Optical Network Terminal)
+        Converts and connections to signal between the ISP line and your local network.
+
+        Modem (Analog Signal (phone line,TV cable), Digital Signal (0,1))
+        ONT (converts to Optical Signal (light pulses) => Electrical signal and sends them to your home router)
+
+--------------------------------------------------
+
+
+sudo apt update
+sudo apt upgrade -y
+
+sudo apt install libgl1-mesa-glx libxcb-xinerama0-dev dialog
+sudo apt --fix-broken install
+cd ~/Downloads
+sudo dpkg -i CiscoPacketTracer_901_Ubuntu_64bit.deb
+sudo apt-get install -f
+

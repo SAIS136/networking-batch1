@@ -1,0 +1,669 @@
+=> IPv4 Address (Internet Protocol - Version 4 , OSI Layer 3)
+
+    IP address mean logical address. (Computer ,phone, IOTs address)
+
+    eg. 192.168.1.1 = IPv4
+
+        192     .168    .1     .1
+        Octet1 Octet2 Octet3 Octet4
+        8bit    8bit   8bit  8bit
+
+        4 Octets x 8 bits = 32 bit
+
+
+    # Binary ?
+
+        Computer doesn;t use Decimal number. It's just used Binary 0 1
+
+        Octet Bit Value
+
+        Bit Position        1st     2nd     3rd     4th     5th     6th     7th     8th
+        value               128     64      32      16      8       4       2       1
+        Binary              2^7     2^6     2^5     2^4     2^3     2^2     2^1
+
+        Value               128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255
+
+        *** 1 octet maximum value is 255.
+        *** so One Octet value can be 0 to 255.
+
+        why not including 9 ? (reason is 9 is not power of 2) ( Binary calculate use for Interget Exponent)
+
+            Bit Position Value
+            1               128     2^7
+            2               64      2^6
+            3               32      2^5
+            4               16      2^4
+            5               8       2^3
+            6               4       2^2
+            7               2       2^1
+            8               1       2^0
+
+-------
+
+=> Decimal to Binary
+
+        *** so One Octet value can be 0 to 255.
+
+        Octet Range in Binary
+        00000000 = 0
+        11111111 = 255
+
+        # 255 ( 255 = 11111111 )
+
+
+                255 - 128 = 127     1
+                128 - 64  = 61      1
+                61 - 32   = 31      1
+                31 - 16   = 15      1
+                15 - 8    = 7       1
+                7-4       = 3       1
+                3-2       = 1       1
+                1-1       = 0       1
+
+
+        # 192 ( 192 = 11000000 )
+
+
+                192 - 128 = 64       1
+                64 - 64   = 0        1
+                0 - 32    = -32      0
+                0 - 16    = -16      0
+                0 - 8     = -8       0
+                0-4       = -4       0
+                0-2       = -2       0
+                0-1       = -1       0
+
+
+        # 168 ( 168 = 10101000 )
+
+
+                168 - 128 = 40       1
+                40 - 64   = -24      0
+                40 - 32   = 8        1
+                8 - 16    = -8       0
+                8 - 8     = 0        1
+                0-4       = -4       0
+                0-2       = -2       0
+                0-1       = -1       0
+
+
+         # 1 ( 1 = 00000001 )
+
+
+                1 - 128   = -127     0
+                1 - 64    = -63      0
+                1 - 32    = -31      0
+                1 - 16    = -15      0
+                1 - 8     = -7       0
+                1-4       = -3       0
+                1-2       = -1       0
+                1-1       = 0        1
+
+
+        # 100 ( 100 = 01100100 )
+
+
+                100 - 128   = -28      0
+                100 - 64    = 36       1
+                36 - 32     = 4        1
+                4 - 16      = -12      0
+                4 - 8       = -4       0
+                4-4         = 0        1
+                0-2         = -2       0
+                0-1         = -1       0
+
+
+        # 6 ( 6 = 00000110 )
+
+
+                6 - 128   = -122     0
+                6 - 64    = -58      0
+                6 - 32    = -26      0
+                6 - 16    = -10      0
+                6 - 8     = -2       0
+                6-4       = 2        1
+                2-2       = 0        1
+                0-1       = -1       0
+
+
+        # 172 ( 172 = 10101100 )
+
+
+                172 - 128  = 44      1
+                44 - 64    = -20     0
+                44 - 32    = 12      1
+                12 - 16    = -4      0
+                12 - 8     = 4       1
+                4-4        = 0       1
+                0-2        = -2      0
+                0-1        = -1      0
+
+
+    192.168.1.1
+
+    192 = 11000000 (8 bits = 1 = 1 Octet = 1 Bytes)
+    168 = 10101000 (8 bits = 1 = 1 Octet = 1 Bytes)
+    1   = 00000001 (8 bits = 1 = 1 Octet = 1 Bytes)
+    1   = 00000001 (8 bits = 1 = 1 Octet = 1 Bytes)
+
+--------
+
+=> Binary to Decimal
+
+# 192 ( 192 = 11000000 )
+
+    1x128   +  1x64   +   0x32   +   0x16   +   0x8   +    0x4    +   0x2    +   0x1
+    128     +    64   +     0    +     0    +     0   +     0     +     0    +     0
+    192
+
+# 172 ( 172 = 10101100 )
+
+    1x128   +  0x64  +   1x32    +  0x16    +  1x8    +   1x4     +  0x2     +  0x1
+    128     +    0   +     32    +     0    +     8   +     4     +     0    +     0
+    172
+
+
+ # 10101010 (170)
+
+    1x128   +  0x64  +    1x32   +   0x16   +   1x8   +   0x4     +  1x2     +  0x1
+    128     +    0   +     32    +     0    +     8   +     0     +     2    +     0
+    170
+
+
+----------------------
+
+=> IPv4 Address
+
+    (i) Network Portion = Which Network?
+    (ii) Host Portion   = Which Device?
+
+
+    A , IP Address = 192.168.1.10 (same network)
+    B , IP Address = 192.168.2.15 (different network)
+    C , IP Address = 192.168.1.60 (same network)
+
+----------------------
+
+=> Subnet Mask
+
+    It's can define Which are Network and Which are Host.
+
+        eg :
+        IP Address  : 192.168.1.10
+        Subnet Mask : 255.255.255.0
+
+        Binary
+        255     .255     .255     .0
+        11111111.11111111.11111111.00000000
+
+        1 Bit = Network Bits
+        0 Bit = Host Bits
+
+
+        11111111.11111111.11111111.00000000
+        -------------24-----------.----8----
+        ----------Network--------.---Host--
+
+        CIDR Prefix /24
+
+        192.168.1.10/24
+
+        /24 = 255.255.255.0
+        /24 = 11111111.11111111.11111111
+
+        /30 = 255.255.255.252
+
+        IP Address : 11000000.10101000.00000001.00000000
+        Subnet     : 11111111.11111111.11111111.00000000
+                                24 bits             8bits
+                            Network Portion 24 bits  Host Portion 8 bits = 32 bits
+
+
+        => Prefix with Subnet Mask
+
+        CIDR        Subnet                  Host Bits
+        /8          255.0.0.0               24
+        /16         255.255.0.0             16
+        /24         255.255.255.0           8
+        /25         255.255.255.128         7   11111111.11111111.11111111.10000000
+                                                10000000 (Binary)
+                                                =1x128 + 0x64 + 0x32 + 0x16 + 0x8 + 0x6 + 0x4 + 0x2
+
+        /26         255.255.255.192         ?   11111111.11111111.11111111.11000000
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 0x32 + 0x16 + 0x8 + 0x6 + 0x4 + 0x2
+                                                =192
+
+        /27         255.255.255.224         ?   11111111.11111111.11111111.11100000
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 0x16 + 0x8 + 0x6 + 0x4 + 0x2
+                                                =224
+
+        /28         255.255.255.240         ?   11111111.11111111.11111111.11110000
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 1x16 + 0x8 + 0x6 + 0x4 + 0x2
+                                                =240
+
+        /29         255.255.255.248         ?   11111111.11111111.11111111.11111000
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 1x16 + 1x8 + 0x6 + 0x4 + 0x2
+                                                =248
+
+        /30         255.255.255.252         ?   11111111.11111111.11111111.11111100
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 1x16 + 1x8 + 1x6 + 0x4 + 0x2
+                                                =252
+
+        /31         255.255.255.254         ?   11111111.11111111.11111111.11111110
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 1x16 + 1x8 + 1x6 + 1x4 + 0x2
+                                                =254
+
+        /32         255.255.255.255         ?   11111111.11111111.11111111.11111111
+                                                10000000 (Binary)
+                                                =1x128 + 1x64 + 1x32 + 1x16 + 1x8 + 1x6 + 1x4 + 1x2
+                                                =254
+------------------------------------------
+
+=> CIDR Prefix ( Classless Inter-Domain Routing - Notation )
+
+    The way to show IP Address & Subnet.
+
+    192.168.1.0/24
+                 \
+                  Prefix Length (Network bits (1))
+
+    192.168.1.0 = Network Address
+    /           = Separator
+    24          = Prefix
+
+    CIDR : 192.168.1.0/24
+    Subnet Mask : 255.255.255.0
+
+
+    # Network Address vs Host Address
+    192.168.1.0/24
+
+    Network Address = 192.168.1.0
+    Host Range      = 192.168.1.1 - 192.168.1.254
+    Broadcast       = 192.168.1.255
+
+    # Host Range ?
+        Device IP Address
+
+    # Network Address
+        Host Bits = 0 Address
+
+        Using Routing
+        Device can't use
+
+    # Broadcast
+        Host Bits = 1 Address
+
+        DHCP Request
+        ARP Request
+        Device can't use
+
+        Device = 192.168.1.255 (Broadcast)
+
+    => Calculate by Host Bits = 8
+
+        Host Bit = 8
+        Total Hosts = 2^8 = 256
+
+        256
+            Network Address (1 pcs)   = 192.168.1.0
+            Broadcast Address (1 pcs) = 192.168.1.255
+            Usable Hosts     = 256 -2 = 254     (192.168.1.1 - 192.168.1.254)
+
+----
+
+    => CIDR Calculator
+
+        Input : 192.168.1.0/24
+            Network     = 192.168.1.0
+            Broadcast   = 192.168.1.255
+            First Host  = 192.168.1.1
+            Last Host   = 192.168.1.254
+            Total Host  = 256
+            Usable Host = 254
+            Subnet Mask = 255.255.255.0
+
+----
+
+    => Network Classes
+
+    # Class C Default /24
+
+        Network : 192.168.1.0
+        Range   : 192.168.1.1 - 192.168.1.254
+        Hosts   : 254
+
+        Use for = Home Network , Small Office
+
+    # Class B Default /16    2^16 - 2
+
+        Network : 172.16.0.0
+        Range   : 172.16.0.1 - 172.16.255.254
+        Hosts   : 65534
+
+        Use for = Medium Enterprise
+
+
+    # Class A Default /8    2^24 - 2
+
+        Network : 10.0.0.0
+        Range   : 10.0.0.1 - 10.255.255.254
+        Hosts   : 16777214
+
+        Use for = Large Enterprise , Data Center
+
+    Private IP Address = Local IP Address (Dosen't show on Internet)
+    We need Router's NAT (Network Address Translation)
+    NAT can convert Private IP (Local IP) to Public IP (Global IP) = IPv4 32 Bit = 2^32 = 4,294,967,296 = (4.3 Billion)
+    World 2026 Population = 8.3 billion (8,315,299,136)
+
+
+------------------------------------------
+
+=> NAT (Network Address Translation)
+
+    NAT work on Router device. convert/connect with Private IP address to Public IP address.
+
+# Without NAT?
+
+    eg. 1 Device needed 1 Public IP.
+
+    Home 1
+        https://whatismyipaddress.com/
+
+        PC      -> 202.165.90.140 (Public IP)
+        Laptop  -> 202.165.90.141 (Public IP)
+        phone   -> 202.165.90.142 (Public IP)
+        TV      -> 202.165.90.143 (Public IP)
+
+    Home 2
+
+        PC      -> 202.165.90.144 (Public IP)
+        Laptop  -> 202.165.90.145 (Public IP)
+
+
+
+# Without NAT?
+
+    eg. Many Devices needed 1 Public IP.
+
+    Home 1
+        https://whatismyipaddress.com/
+
+        PC      -> 192.168.1.100 (Private IP)  -> 202.165.90.140 (Public IP)
+        Laptop  -> 192.168.1.101 (Private IP)  -> 202.165.90.141 (Public IP)
+        phone   -> 192.168.1.102 (Private IP)  -> 202.165.90.142 (Public IP)
+        TV      -> 192.168.1.103 (Private IP)  -> 202.165.90.143 (Public IP)
+
+
+# How NAT work?
+
+    PC 192.168.1.6 (Private IP) Request to Google
+
+    Router (NAT)
+
+    Private IP -> Public IP
+    192.168.1.6 ->
+
+    -> Request to Google ([2404:6800:4003:c11::65] Public IP)
+
+    Source IP       : 192.168.1.6 (Private IP)
+    Source Port     : 54321
+    Destination IP  : ([2404:6800:4003:c11::65] Public IP) Google
+    Source Port     : 443
+
+# NAT (3 types)
+    (i) Static NAT (One to One)
+    (ii) Dynamic NAT (Many to Many)
+    (iii) PAT / NAT Overload (Many to One)
+
+        Static/Dynamic NAT use IP Address
+        PAT use Port Number
+
+    (i) Static NAT (One to One)
+
+        1 Private IP <-> 1 Public IP , always connected.
+
+        Internal PC             Router              Internet
+        192.168.1.10            NAT table           Public IP
+
+        NAT table
+            Inside Local            Inside Global
+            192.168.1.10            202.165.90.140
+
+        Web Sever
+        Mail Sever
+        Security Camera / DVR
+
+        ISP -> DIA (Static Public IP) -> Router (192.168.1.1) NAT (Port forward (192.168.1.10)) -> Web Server (192.168.1.10)
+
+    (ii) Dynamic NAT (Many to Many)
+
+        Many Private IP <-> Many Public IP
+
+        Internal Network
+        192.168.1.5 , 192.168.1.6 , 192.168.1.7 , 192.168.1.8 , 192.168.1.9
+
+        Router
+        Public IP : 202.165.90.140 , 202.165.90.141 , 202.165.90.142
+
+        NAT table
+            Inside Local            Inside Global           Time Out
+            192.168.1.5             202.165.90.140          00:05
+            192.168.1.6             202.165.90.141          00:053
+            192.168.1.7             202.165.90.142          00:01
+            192.168.1.8             Q
+            192.168.1.9             Q
+
+        Users for
+            ISP
+
+    (iii) PAT (Port Address Translation) / NAT Overload (Many to One)
+
+        Many Private IP <-> 1 Public IP , use Port Number
+
+        Internal Network
+        192.168.1.10:50000      192.168.1.11.:50000     192.168.1.12:50000      192.168.1.13.:50000
+
+        Router      (PAT  - Single Public IP)
+        Public IP : ([2404:6800:4003:c11::65] Public IP) Google
+
+
+        PAT table
+            Inside Local IP     Inside Local IP (Client OS Choose)           Inside Global IP          Inside Global IP (Router Choose)
+            192.168.1.10        50000                                           202.165.90.140            10001
+            192.168.1.11        50000                                           202.165.90.140            10002
+            192.168.1.12        50000                                           202.165.90.140            10003
+            192.168.1.13        50000                                           202.165.90.140            10004
+
+        User for
+            Home Router - wifi Router
+            Office Network
+
+        eg:
+            Home wifi (Public IP 202.165.90.140)
+
+            Laptop 192.168.1.10:50000 -> 202.165.90.140:10001
+            phone  192.168.1.11:50000 -> 202.165.90.140:10002
+            TV     192.168.1.12:50000 -> 202.165.90.140:10003
+
+        step by step
+
+            1.Laptop (192.168.1.10:50000) -> https://google.com:443 send request
+            2.Router work
+                Source: 192.168.1.10:50000 -> 202.165.90.140:10001
+            3.Save at NAT table
+                192.168.1.10:50000 <-> 202.165.90.140:10001
+            4.Google reply packet to 202.165.90.140:10001
+            5.Router check (NAT table)
+                202.165.90.140:10001 -> 192.168.1.10:50000
+            6. show google page to Laptop
+
+
+---------------------------------------------------
+
+=> Port
+
+    Port Number = 16 bits = 2^16 = 655,36
+
+        Port 0 (reserved)
+        Usable ports = 65,536 - 1 = 65,535
+        Port Range = 1 to 65,535
+
+        IANA Standard (Internet Assigned Numbers Authority)
+            3 types = (i) 0       to 1023 -> Well-Known Ports
+                      (ii) 1024   to 49151 -> Registered Ports
+                      (iii) 49152 to 65535 -> Dynamic Ports / Private Ports
+
+                    (i) Port 0 to 1023 = System / Well-Known Ports (1024)
+
+                        80      http
+                        443     https
+                        22      SSH
+                        53      DNS
+
+                    (ii) Port 1024 to 49151 -> Registered Ports
+
+                        3306    mysql
+                        27017   mongodb
+                        5432    PostgreSQL
+
+                    (iii) Port 49152 to 65535 -> Dynamic Ports / Private Ports
+
+                        PAT (Dynamic/Ephemeral Port Range)
+                        49152 - 65535 = 16383
+
+
+    => Port Reuse
+
+        Time 1 : Laptop -> google.com
+                 192.168.1.10:5000 -> 203.0.113.5:10001
+                 Port (10001)
+
+        Time 2 : Laptop -> google.com
+                 192.168.1.10:5000 -> 203.0.113.5:10001
+                 Port (10001 -> remove (timeout))
+
+        Time 1 : Phone -> facebook.com
+                 192.168.1.25:5000 -> 203.0.113.5:10001
+                 Port (10001)
+
+-------------------------------------------
+
+=> Private IP , Public IP
+
+    Private IP              Public IP
+    Local Network           Global Unique
+    Internet route (no)     Internet route (yes)
+    Nobody see              Everybody can see
+    NAT Internet            ISP
+
+
+=> Static IP , Dynamic IP
+
+    Static IP               Dynamic IP
+    dosen't change          can change
+    Manual / Reservationn   DHCP / ISP
+    for server              for client
+    expensive               free
+
+
+    Private IP = Static (or) Dynamic
+    Public IP = Static (or) Dynamic
+
+-------------------------------------------
+
+=> Loopback , localhost & Bind Address
+
+    Loopback Address (Doesn't reach to internet route and Router as well)
+        IPv4 = 127.0.0.1        (localhost)
+        IPv6 = ::1
+
+        http://127.0.0.1
+
+    localhost is hostname
+
+        http://localhost
+
+
+    Bind Address
+
+        IPv4 = 0.0.0.0
+        IPv6 = ::
+
+        server.listen(3000,"0.0.0.0");      This tells the server to listen on port 3000 across all available local IPv4 interfaces, including Loopback and LAN interface.
+
+
+
+    port forward (firewall)
+
+------------------------------------------------
+
+=> DHCP (Dynamic Host Configuration Protocol)
+
+    DHCP is a network Protocol that automatically provides network Configuration to devices such as Computer,phones,smart/android TV.
+
+    DHCP will provides
+        IP Address
+        Subnet Mask
+        Default Gateway
+        DNS Server
+        Lease Time
+
+--------------------------------------------------
+
+=> Default Gateway
+
+# Without Default Gateway
+    In a typical network , a PC Without a "Default Gateway" can communicate with devices on its local subnet, but can't reach the I
+
+    check Default Gateway
+        Windows : ipconfig
+        Linux   : ip route
+
+
+---------------------------------------------------
+
+=> MAC Address (Media Access Control)
+
+    Factory-Assigned by manufacturer -> globally unique
+
+    size : 48bit (6 byte) 8 bit x g Bytes = 48 bit
+
+    eg written in hex : D8:B3:2F:A6:94:C3
+
+    Use by Switch to forward frames within a local Network.
+
+    OUI = Organizationally Unique Identifier (24 bit)                                   Device ID (24 bit)
+    Intel, Cisco , Apple, Tplink..
+    Vendors                                                                             unique per device
+    D8:B3:2F                                                                            A6:94:C3
+
+    # Linux
+    ip neigh
+
+    # Windows
+    arp -a
+
+---------------------------------------------------
+
+=> ARP (Address Resolution Protocol)
+
+    ARP maps an IPv4 address to a MAC address on the local network.
+
+    "Who has this IP address?"
+
+    IP Address (Layer 3 , Network Layer) = Logical Address
+    MAC Address (Layer 2 , Data Link Layer) = Physical Address
+
+    ARP can connected with IP Address & MAC Address
+
+    ARP converts IP to MAC ( ARP works only inside )
+
+---------------------------------------------------
