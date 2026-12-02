@@ -1,0 +1,121 @@
+=> Wi-Fi ?
+
+    Wireless LAN technology.
+    Client connect by : select SSID (Service Set Identifier) -> authentication -> join LAN vai radio link
+    You can connect to AP (Access Point) but have no Internet if WAN/ISP is down
+
+    Frequency Bands
+    Band
+    2.4 GHz                 Good Range, better wall penetration         lower speed                     IOT,far areas,legacy device
+    5 GHz                   better throughput                           shorter range than 2.4GHz       Laptop,phone,streaming,office
+    6 GHz                   wide channel
+
+    Note : Higher Frequency can't be always better.
+        Consider Coverage, walls, client capability and local regulations.
+
+----
+
+=> Wireless Access Point (AP)
+
+    Bridge Wi-Fi clients <> Wired LAN (Layer 2)
+
+    Type
+        (i) indoor Access Point
+        (ii) outdoor Access Point
+
+    Standlone Access Point Features
+        WAN routing (Ethernet uplink)
+            Wireless name change / password
+            Standlone AP does NOT do WAN routing , NAT ,or firewall
+            PoE powered (ceiling/wall mount, outdoor)
+            Enterprise APs managed via controller with Cloud
+            Can map Multiple SSID -> VLANs (modal-dependent)
+        Wireless frame <> Ethernet Frames
+        NAT / Internet Firewall
+
+
+    Wifi Router (Wifi6, Wifi7, Wifi9)
+        WAN     (ONU)
+        LAN
+        SIM                 4G/LTE          5G
+
+        Mode : SIM
+        Mode : Router (ISP)
+        Mode : Access Point
+        Mode : Extends / Repeater
+
+        Added Features:
+            Media Access    (USB / SD Card)
+            Dual WAN        (Load Balance [Failed Over] , Combine)
+            SIM + WAN       (Load Balance [Failed Over] , Combine)
+
+            LAN Port
+            1.5Gbs
+            2 Gbs
+            8 Gbs
+            10 Gbs
+
+        Ask to seller?
+
+            5G support?
+
+            WAN port?
+                Load Balance ? Combine ?
+
+            Cloud Manage ?
+
+            Mode ?
+                AP
+                Extends     (Mesh)
+
+            Dual Band ?
+                2.4GHz 5GHz (mix)
+
+            Wifi Generation
+                WIFI 6
+                WIFI 7 (region)
+
+            Port
+                10/100
+                1000 Gbs
+
+
+    Wifi Router
+        SIM
+        Router
+
+    Wifi Router
+        Router
+        Access Point
+        Extends
+
+    Wifi Router
+        Router
+        Access Point
+
+    Wifi Router
+        Router
+
+---------------------------------------------
+
+=> WIFI (Mode)      : Extends / Repeater
+=> Standlone        : Extends / Repeater
+
+    Receives existing WIFI wirelessly and re-broadcasts (share radio airtime)
+
+---------------------------------------------
+
+=> Outdoor Access Point
+
+    Wireless Bridge
+        Connect wired LANs at two locations via Wireless link
+
+            Point to Point (or) Point to Multi Point
+
+            Use For : Internet, Local Network, CCTV
+
+            Note : Must be Face to Face
+                    Clear line of sight
+                    Grounding & Lighting Protection
+
+---------------------------------------------

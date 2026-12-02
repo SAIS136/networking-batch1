@@ -1,0 +1,289 @@
+=> Useful Commands
+
+
+Windows / MAC / Linux
+
+=> Windows
+    ipconfig
+    ipconfig /all
+
+=> Linux
+
+    ip addr
+        This command displays the IP addresses of network interfaces.
+
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-J2J6EHAL
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : DA-B3-2F-A6-94-C3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : DE-B3-2F-A6-94-C3
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : D8-B3-2F-A6-94-C3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::793d:b066:d7f4:6f18%9(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.20.10.2(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.240
+   Lease Obtained. . . . . . . . . . : Sunday, November 22, 2026 9:03:39 PM
+   Lease Expires . . . . . . . . . . : Sunday, November 22, 2026 11:34:04 PM
+   Default Gateway . . . . . . . . . : 172.20.10.1
+   DHCP Server . . . . . . . . . . . : 172.20.10.1
+   DHCPv6 IAID . . . . . . . . . . . : 148419375
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-67-AB-B3-60-6D-3C-F1-A6-8D
+   DNS Servers . . . . . . . . . . . : fe80::3c07:d7ff:fe6b:6164%9
+                                       172.20.10.1
+                                       fe80::3c07:d7ff:fe6b:6164%9
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter outline-tap0:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-23-9A-16-89
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+# lo: <LOOPBACK,UP,LOWER_UP>
+    This is the local loopback. It is used for the computer to communicate with itself.
+    127.0.0.1 is call localhost
+    It is an interface that always exists regardless of the network card.
+
+# enp3s0: <BROADCAST,MULTICAST,UP,LOWER_UP>
+    This is the actual physical LAN card (computer's network cable port.)
+
+    fe80::793d:b066:d7f4:6f18%9
+
+    172.20.10.2
+
+    dynamic
+        means the IP is automatically obtained from DHCP(from router)
+
+    state UP
+        means the network is connected (active)
+
+    valid_lft 31324sec (about 8 hours) (default is about 12hours)
+    valid_lft 30491sec
+        is the remaining lease time of the IP (approximately 12 hours)
+            What if 0sec?
+                The IP address will lost.
+                That network will be disconnected.
+                It will try to obtain a new IP.
+
+    altname enxe46f13a8da23
+        is other naming aliases of the interface.
+
+------------------------------------------------------
+
+# If you are using Docker Image!
+
+    5: dockerO: ‹NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default
+    link/ether 02:42:d2:2a:bc:89 brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker@
+        valid_lft forever preferred_lft forever
+
+    Docker ?
+    Doker is an open platform that helps your package application into islated enviroments call "containers" and runs them consistently anywhere.
+
+------------------------------------------------------------------------------------------------------------
+
+=> ifconfig     (sudo apt install net-tools)
+
+    ifconfig
+
+    dockero:Flags=4099<UP, BROADCAST, MULTICAST> mtu 1500
+        inet 172.17.0.1
+        netmask 255.255.0.0
+        broadcast 172.17.255.255
+        ether 02:42:12:ac:52:76
+        txqueuelen 0 (Ethernet)
+        RX packets 0 bytes 0 (0.0 B)
+        RX errors 0 dropped 0 overruns 0 frame 0
+        TX packets 0 bytes 0(0.0 B)
+        TX errors 0
+        dropped 0 overruns 0 carrier 0 collisions 0
+    eth0: flags=4163<UP, BROADCAST, RUNNING, MULTICAST> mtu 1500
+        inet 172.31.41.115 netmask 255.255.240.0 broadcast 172.31.47.255
+        inet6 fe80::73:7bff:fe8d:5d6a prefixlen 64 scopeid 0x20<link›
+        ether 02:73:7b:8d:5d:6a txqueuelen 1000
+        (Ethernet)
+        RX packets 1936 bytes 184297 (184.2 KB)
+        RX errors 0 dropped 0 overruns 0 frame O
+        TX packets 1982 bytes 242237 (242.2 KB)
+        TX errors 0 dropped e overruns 0 carrier 0 collisions 0
+    1o: flags=73<UP, LOOPBACK, RUNNING> mtu 65536
+        inet 127.0.0.1 netmask 255.0.0.0
+        inet6 ::1 prefixlen 128 scopeid 0x10<host› loop txqueuelen 1000 (Local Loopback)
+        RX packets 80 bytes 8131 (8,1 KB)
+        RX errors 0 dropped e overruns 0 frame 0
+
+
+
+    Since it is RUNNING , the network is fully working
+
+        RX packets 1936 bytes 184297 (184.2 KB)
+        RX errors 0 dropped 0 overruns 0 frame O
+
+            RX = Receive (Download)
+
+            RX packets  = a small piece of data sent over the network. (Large data is split into small pieces and send.)
+            RX bytes    = Unit of measurement for data amount.
+
+        TX packets 1982 bytes 242237 (242.2 KB)
+        TX errors 0 dropped e overruns 0 carrier 0 collisions 0
+
+            TX = Transmit   (Upload)
+
+            TX packets  = a small piece of data sent over the network. (Large data is split into small pieces and send.)
+            TX bytes    = Unit of measurement for data amount.
+
+        Unit                                Amount
+        1 byte (B)                          8 bits
+        1 Kibibyte (KiB)                    1024 bytes
+        1 Mebibyte (MiB)                    1024 Kib
+
+        1 x 1024 KiB x 1024 bytes = 1048576 bytes
+
+        dropped 145 means that 145 packets were dropped during RX (receiving).But there is nothing to worry about.
+
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+
+=> ip route
+
+    ip route is a command used to view and modify the kernel's routing table.
+    it shows the table that defines "which path the data should take."
+
+        ip route                = check routing table
+        ip route show default   = default Gateway
+        ip route get 8.8.8.8    = How's going 8.8.8.8
+
+        default via 10.0.2.2 dev enp0s3 proto dhcp metric 100
+        0.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100
+
+        default via = means all data up/down are using this route/NIC.(this is the main route your internet traffic takes.)
+        0.0.2.0/24  = Gateway router to go through for this route
+        metric 100  = priority level (lower is higher priority)
+
+        proto scope link = this network is a directly connected link.
+        proto kernal     = when an IP is assigned to the interface.
+
+# 8.8.8.8 ?
+    is the ip address of google's DNS Server.This is the most famous and most widely used DNS server address in the world.
+
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+
+=> ping
+
+ping 8.8.8.8
+ping -c 5 8.8.8.8       (c = count)
+
+    This checks wether your internet is working at the IP level.
+
+    Why 8.8.8.8?
+        It's easy to remember
+        Google is always online.
+        You can test directly with IP without need DNS
+
+ping 8.8.8.8
+Reply from 8.8.8.8: bytes=32 time=49ms TTL=113
+Reply from 8.8.8.8: bytes=32 time=51ms TTL=113
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=113
+Reply from 8.8.8.8: bytes=32 time=46ms TTL=113
+
+ping -c 4 google.com
+    Pinging google.com [2404:6800:4003:c04::64] with 32 bytes of data:
+    Reply from 2404:6800:4003:c04::64: time=45ms
+    Reply from 2404:6800:4003:c04::64: time=50ms
+    Reply from 2404:6800:4003:c04::64: time=39ms
+    Reply from 2404:6800:4003:c04::64: time=46ms
+
+    Ping statistics for 2404:6800:4003:c04::64:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+    Approximate round trip times in milli-seconds:
+    Minimum = 39ms, Maximum = 50ms, Average = 45ms
+
+=> 64 bytes
+    56 + 8 = 64 bytes
+
+=> icmp_seq (Internet Control Message Protocol)
+
+    It a network Protocol used to send error messages and control message within a network.
+
+    It's not used for carrying data. Instead,it's used for testing and notification such as
+        Is the connection working?
+        Can this host be reached?
+
+=> ttl (Time To Live)
+
+    Time To Live shows how many routers the packet passed through.
+    Normally : started between 64 or 128
+
+=> time (Go and Back)
+
+    Round Trip Time (time taken to send and receive back. shown in millisecond (ms))
+
+
+
+    Ping statistics for 2404:6800:4003:c04::64:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),time 3004ms
+    Approximate round trip times in milli-seconds:
+    Minimum = 39ms, Maximum = 50ms, Average = 45ms
+
+    4 packets transmitted       = 4 packets were sent
+    4 Received                  = 4 packets came back
+    0% packet loss              = no packets were lost. meaning the network connection is good
+    time 3004ms                 = total duration (about 3 seconds)
+
+    min         = shortest rounded-trip trip
+    avg         = average rounded-trip trip
+    max         = longest rounded-trip trip
+    mdev        = variation between times ( mean deviation = the smaller the more stable connection)
+
+
+ping -c 4 192.168.88.1      (MicroTik)
+
+ping -c 4 192.168.110.1      (Ruiji)
+
+
+ping 192.168.1.6 (current computer)
+
+    Pinging 192.168.1.6 with 32 bytes of data:
+    Reply from 192.168.1.6: bytes=32 time<1ms TTL=128
+    Reply from 192.168.1.6: bytes=32 time<1ms TTL=128
+    Reply from 192.168.1.6: bytes=32 time<1ms TTL=128
+    Reply from 192.168.1.6: bytes=32 time<1ms TTL=128
+
+    Ping statistics for 192.168.1.6:
+        Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+    Approximate round trip times in milli-seconds:
+        Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
